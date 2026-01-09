@@ -2,7 +2,7 @@
 export type TabType = 'posts' | 'about' | 'friends' | 'photos' | 'videos' | 'reels';
 export type PrivacyLevel = 'public' | 'friends' | 'private';
 export type ReactionType = 'like' | 'love' | 'care' | 'haha' | 'wow' | 'sad' | 'angry' | null;
-export type GlobalView = 'home' | 'profile' | 'watch' | 'marketplace' | 'groups' | 'gaming';
+export type GlobalView = 'home' | 'profile' | 'watch' | 'marketplace' | 'groups' | 'gaming' | 'notifications' | 'menu';
 
 export interface Comment {
   id: string;
@@ -38,6 +38,16 @@ export interface Story {
   link?: string; 
   timestamp: number;
   privacy: PrivacyLevel;
+}
+
+export interface Notification {
+  id: string;
+  user: string;
+  avatar: string;
+  text: string;
+  time: string;
+  isRead: boolean;
+  type: 'like' | 'comment' | 'friend' | 'system';
 }
 
 export interface ProfileData {

@@ -1,0 +1,18 @@
+
+{
+  "short_name": "Facebook",
+  "name": "Paco Show | Facebook",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F0F2F5",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#F0F2F5",
+  "orientation": "portrait"
+}

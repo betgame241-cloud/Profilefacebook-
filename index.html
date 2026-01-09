@@ -4,7 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Doris Jocelyn | Facebook</title>
+    <title>Paco Show | Facebook</title>
+    
+    <!-- PWA CONFIGURATION -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#F0F2F5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Facebook">
+    <link rel="apple-touch-icon" href="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg">
     
     <!-- LIBRERÍAS EXTERNAS (CDN) -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -30,10 +38,12 @@
   "imports": {
     "react": "https://esm.sh/react@18.2.0",
     "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
-    "react/": "https://esm.sh/react@18.2.0/",
+    "react-dom": "https://esm.sh/react-dom@18.2.0",
     "@google/genai": "https://esm.sh/@google/genai@0.1.1",
     "firebase/app": "https://esm.sh/firebase@10.8.0/app",
     "firebase/firestore": "https://esm.sh/firebase@10.8.0/firestore",
+    "firebase/analytics": "https://esm.sh/firebase@10.8.0/analytics",
+    "react/": "https://esm.sh/react@^19.2.3/",
     "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
     "firebase/": "https://esm.sh/firebase@^12.7.0/"
   }
